@@ -1,0 +1,20 @@
+{
+  "name": "wikidownloader",
+  "version": "1.0.0",
+  "description": "Wiki Downloader for zread.ai and similar sites",
+  "main": "save-zread.js",
+  "scripts": {
+    "start": "node save-zread.js",
+    "download": "node save-zread.js"
+  },
+  "dependencies": {
+    "puppeteer": "^21.0.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "cheerio": "^1.0.0-rc.12",
+    "fs-extra": "^11.0.0"
+  },
+  "keywords": ["wiki", "downloader", "puppeteer", "offline"],
+  "author": "",
+  "license": "MIT"
+}
